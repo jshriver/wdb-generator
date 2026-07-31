@@ -1,6 +1,6 @@
 # wdb-generator
 
-A high-throughput PGN-to-SQLite compiler that builds a **weighted opening/path database** ("WDB") from a large PGN file. It walks the mainline moves of every game, records each position (as a truncated FEN) and each move taken from it, and tallies win/draw/loss outcomes for that specific path — the result is a queryable tree of "from this position, this move was played N times, with this W/D/L split."
+A high-throughput PGN-to-SQLite compiler that builds a **weighted opening/path database** ("WDB") from a large PGN file. It walks the mainline moves of every game, records each position (as a truncated FEN) and each move taken from it, and tallies white/draw/black outcomes for that specific path — the result is a queryable tree of "from this position, this move was played N times, with this W/D/B split."
 
 Built for very large PGN collections (millions of games) with resumability, deduplication, and a bounded RAM budget.
 
