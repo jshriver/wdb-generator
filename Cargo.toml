@@ -1,0 +1,25 @@
+[package]
+name = "wdb-generator"
+version = "2.1.0"
+edition = "2024"
+
+[[bin]]
+name = "wdb-generator"
+path = "src/main.rs"
+
+[dependencies]
+anyhow     = "1.0"
+clap       = { version = "4.5", features = ["derive"] }
+lru        = "0.18.1"
+pgn-reader = "0.29"
+rusqlite   = { version = "0.40.1", features = ["bundled"] }
+sha2       = "0.11.0"
+shakmaty   = "0.30.1"
+indicatif = "0.18.6"
+ctrlc = "3"
+
+[profile.release]
+opt-level     = 3
+lto           = true
+codegen-units = 1
+strip         = true   # smaller binary, faster startup
