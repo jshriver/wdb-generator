@@ -68,4 +68,4 @@ These are sized for a ~12 GB RAM budget (see comments in `main.rs`); adjust down
 ## Notes
 
 - Only games with a recognized `Result` tag (`1-0`, `1/2-1/2`, `0-1`) are counted; games with any other or missing result are skipped.
-- Player rating (Elo) is **not** currently used as a filter — every valid, legal game is counted regardless of player strength.
+- Player rating (Elo) is **not** currently used as a filter — instead relies on pgn-extract to pre-filter games into the suitable ELO range.
